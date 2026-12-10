@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/jadavpur-university-resume-template?ref=github)
 
-![Jadavpur University Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212e7-500c-714c-8be3-1d3a8a2b49b6/1796752221508.webp)
+![Jadavpur University Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a212e7-500c-714c-8be3-1d3a8a2b49b6/1796752221508.webp)
 
 [Download the sample PDF](jadavpur-university-resume-template.pdf)
 
