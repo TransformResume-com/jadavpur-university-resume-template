@@ -15,6 +15,14 @@ Jadavpur University Resume Template. A one-page A4 resume for Jadavpur Universit
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Jadavpur University writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Jadavpur University resume template, Jadavpur University resume, Jadavpur University CV, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
